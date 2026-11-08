@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111111" />
+  <meta name="description" content="Chord.LK — Sinhala songs with guitar chords." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Chord.LK — Sinhala Songs with Guitar Chords</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Chord.LK home"><span class="brand-icon">🎸</span><span>Chord<span class="accent">.LK</span></span></a>
+      <div class="header-actions"><button class="icon-button" id="themeToggle" title="Toggle light mode" aria-label="Toggle light mode">☀</button><a class="admin-link" href="admin.html">Admin</a></div>
+    </div>
+  </header>
+
+  <main class="container" id="app">
+    <section class="hero">
+      <div><p class="eyebrow">SRI LANKAN MUSIC LIBRARY</p><h1>Sinhala songs,<br /><span class="accent">play your way.</span></h1><p class="hero-copy">ගිටාර් chords සමඟ ඔබේ ප්‍රියතම සිංහල ගීත.</p></div>
+      <div class="hero-note">♫</div>
+    </section>
+
+    <section class="library-controls" aria-label="Song filters">
+      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search songs, artists or lyrics..." autocomplete="off" /></label>
+      <button class="favorites-filter" id="favoritesFilter"><span>★</span> Favorites <b id="favoriteCount">0</b></button>
+      <div class="chips" id="categoryChips"></div>
+    </section>
+
+    <section class="list-heading"><div><p class="eyebrow">YOUR PLAYLIST</p><h2 id="listTitle">All Songs</h2></div><span id="resultCount" class="result-count"></span></section>
+    <section id="songList" class="song-grid" aria-live="polite"></section>
+    <div id="emptyState" class="empty-state" hidden><div>♫</div><h3>No songs found</h3><p>Try a different search or category.</p></div>
+  </main>
+
+  <div id="songModal" class="modal" hidden><div class="modal-backdrop" data-close="true"></div><article class="song-view" role="dialog" aria-modal="true" aria-labelledby="viewTitle">
+    <div class="view-top"><button class="back-button" id="closeModal">← <span>Back to songs</span></button><button class="favorite-star" id="viewFavorite" aria-label="Toggle favorite">☆</button></div>
+    <div class="song-meta"><p id="viewCategory" class="eyebrow"></p><h2 id="viewTitle"></h2><p id="viewArtist" class="artist-line"></p><div class="meta-pills"><span>Original key <b id="viewOriginalKey"></b></span><span>Current key <b id="viewCurrentKey"></b></span></div></div>
+    <div class="toolbar">
+      <div class="tool-group"><span class="tool-label">Transpose</span><div class="segmented"><button id="transposeDown">−</button><strong id="transposeValue">0</strong><button id="transposeUp">+</button></div></div>
+      <label class="select-tool"><span class="tool-label">Capo</span><select id="capoSelect"><option value="0">No capo</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></label>
+      <div class="tool-group"><span class="tool-label">Text size</span><div class="segmented"><button id="fontDown">A−</button><button id="fontUp">A+</button></div></div>
+      <label class="switch-tool"><span class="tool-label">Chords</span><input type="checkbox" id="chordsToggle" checked /><span class="switch"></span></label>
+      <label class="switch-tool"><span class="tool-label">AutoScroll</span><input type="checkbox" id="scrollToggle" /><span class="switch"></span></label>
+      <label class="speed-tool"><span class="tool-label">Scroll speed</span><input id="scrollSpeed" type="range" min="1" max="5" value="3" /></label>
+    </div>
+    <div id="lyrics" class="lyrics" tabindex="0"></div>
+    <div class="view-footer"><button class="secondary-button" id="copyLyrics">▣ Copy Lyrics</button><button class="primary-button" id="shareSong">↗ Share</button></div>
+  </article></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
