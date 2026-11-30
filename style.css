@@ -18,3 +18,7 @@
   }
 }
 
+.hero {
+  display: none !important;
+}
+
