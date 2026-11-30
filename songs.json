@@ -1,17 +1,18 @@
 [
-{"id":1,"title":"සඳකඩ පහණ","artist":"සුනිල් එදිරිසිංහ","category":"Old Songs","originalKey":"G","lyricsWithChords":"[G]සඳකඩ පහණක [Em]කැටයම් ඔපලා\n[C]පාවෙන දිය රැලි [D]මත සැඟවීලා\n[G]ගියෙදෝ අප දෙදෙනා [C]හමුවූ දා\n[Am]මතකද තවමත් [D]ඒ සුන්දර දා"},
-{"id":2,"title":"කවිකාරියේ","artist":"අමරසිරි පීරිස්","category":"Old Songs","originalKey":"C","lyricsWithChords":"[C]කවිකාරියේ [G7]ඔබේ නෙත් අද්දර\n[Am]නොලියූ කවියක් [F]ඉතිරිව ඇත තව\n[C]නිහඬව හිඳිමින් [Em]සුළඟට කියනවා\n[F]ආදරේ කියලා [G7]ආදරේ කියලා"},
-{"id":3,"title":"දුරකථනයෙන්","artist":"කසුන් කල්හාර","category":"New Songs","originalKey":"Am","lyricsWithChords":"[Am]දුරකථනයෙන් [F]ඔබේ හඬ ඇහෙන විට\n[C]දුර ගියත් මගේ [G]හිත ළඟයි නුඹ\n[Am]රාත්‍රිය පුරාම [F]තරු ගණින මම\n[Dm]ඔබ එනතුරු [E7]බලා ඉන්නම්"},
-{"id":4,"title":"පෙම් සිහිනේ","artist":"උමාරියා සිංහවංශ","category":"Love Songs","originalKey":"D","lyricsWithChords":"[D]පෙම් සිහිනේ [A]හිත පුරා ඇඳිලා\n[Bm]ඔබේ නමින් [G]මල් පිපිලා\n[D]ළඟින් ඉඳන් [F#m]සිනහා වෙලා\n[G]ජීවිතේම [A]ඔබට ලියා"},
-{"id":5,"title":"මැණිකේ මගේ හිතේ","artist":"යොහානි","category":"New Songs","originalKey":"F#","lyricsWithChords":"[F#]මැණිකේ මගේ හිතේ [C#]ඔබටයි මේ ආදරේ\n[D#m]කියන්න බැරි තරම් [B]හිතේ ආදරේ\n[F#]රෑ පුරාම [C#]ඔබ සිහිවෙනවා\n[B]මගේ හිත [C#]ඔබ සොයනවා"},
-{"id":6,"title":"සුරංගනී","artist":"ඩෙස්මන් ද සිල්වා","category":"Baila","originalKey":"G","lyricsWithChords":"[G]සුරංගනී [D]සුරංගනී\n[Em]නටමු අපි [C]බයිලා කියා\n[G]තාලයට [D]පා තබලා\n[C]සිනහවෙමු [D]රාත්‍රිය පුරා"},
-{"id":7,"title":"කොළඹ නගරේ","artist":"Costa","category":"Rap","originalKey":"Em","lyricsWithChords":"[Em]කොළඹ නගරේ [C]lights on, අපි යනවා\n[G]හිතේ තියෙන [D]dream එක අරන් දුවනවා\n[Em]වෙහෙසක් නෑ [C]අපේ ගමන දිගයි\n[G]අද නැතත් [D]හෙට දිනනවා"},
-{"id":8,"title":"සඳ මෝරා","artist":"වික්ටර් රත්නායක","category":"Classical","originalKey":"Eb","lyricsWithChords":"[Eb]සඳ මෝරා [Bb]පිපුණු රැයක\n[Cm]තරු මල් [Ab]වැටෙන අහසක\n[Eb]ඔබ ආවා [Gm]හද නිවන්න\n[Ab]මගේ ලොව [Bb]එළිය කරන්න"},
-{"id":9,"title":"අවසන් ලියුමයි","artist":"චාමර වීරසිංහ","category":"Film Songs","originalKey":"A","lyricsWithChords":"[A]අවසන් ලියුමයි [E]ඔබට ලියන්නේ\n[F#m]කඳුළු වැටෙනවා [D]අකුරු මැකෙන්නේ\n[A]ආයෙත් නොඑනා [E]ගමනක් යන්නේ\n[D]ඔබට සුභ පතලා [E]හිත සනසන්නේ"},
-{"id":10,"title":"සොඳුරු අතීතය","artist":"එඩ්වඩ් ජයකොඩි","category":"Old Songs","originalKey":"C","lyricsWithChords":"[C]සොඳුරු අතීතය [Am]නිමා කරමින්\n[F]අලුත් ලොවකට [G]පියමං කරමින්\n[C]මතක මාවතේ [Em]හෙමින් ඇවිදින්\n[F]ඔබ සමුගත්තා [G]සිනහවකින්"},
-{"id":11,"title":"මගේ සඳ","artist":"ශිහාන් මිහිරංග","category":"Love Songs","originalKey":"Bb","lyricsWithChords":"[Bb]මගේ සඳ ඔබයි [F]අහසේ දිලෙනා\n[Gm]මගේ ලොව ඔබයි [Eb]හදවත පුරනා\n[Bb]ඔබේ නෙත් ළඟ [Dm]මම නැවතීලා\n[Eb]සදා ඔබේමයි [F]කියමි ආදරේ"},
-{"id":12,"title":"රන් සමනලයෝ","artist":"නිර්මලා රණතුංග","category":"Classical","originalKey":"D","lyricsWithChords":"[D]රන් සමනලයෝ [A]අහසේ පියඹලා\n[Bm]මල් සුවඳ ගෙන [G]එන්න මා වෙත\n[D]හිරු කිරණ සේ [F#m]හිතේ දිලෙන්න\n[G]වසන්තය ගෙන [A]එන්න මා වෙත"},
-{"id":13,"title":"හිමි නොවන ආදරේ","artist":"සනුක වික්‍රමසිංහ","category":"Film Songs","originalKey":"E","lyricsWithChords":"[E]හිමි නොවන ආදරේ [B]හිතේ තියාගෙන\n[C#m]ඔබ යන මග [A]බලා හිඳිමි මම\n[E]කියන්න බැරි දේ [G#m]ගීයක ලියලා\n[A]නිහඬවම [B]ඔබට පුදන්නම්"},
-{"id":14,"title":"කන්ද උඩරට","artist":"රූකාන්ත ගුණතිලක","category":"New Songs","originalKey":"G","lyricsWithChords":"[G]කන්ද උඩරට [C]සීතල සුළඟේ\n[Am]ඔබේ මතකය [D]පාවී එන්නේ\n[G]මල් පිපෙනවා [Em]මාවත දිගේ\n[C]ඔබ එනතුරු [D]මම බලා ඉන්නේ"},
-{"id":15,"title":"අපි දෙන්නා","artist":"බාතිය සහ සන්තුෂ්","category":"Baila","originalKey":"A","lyricsWithChords":"[A]අපි දෙන්නා [E]එකතු වෙලා\n[F#m]ලෝකය වටේ [D]යමුද නටලා\n[A]සින්දු කියලා [E]හිනැහිලා\n[D]ජීවිතේ මේ [E]රස විඳලා"}
+  {
+    "id": 16,
+    "title": "ආශා (Aasha)",
+    "artist": "Daddy",
+    "category": "New Songs",
+    "originalKey": "Bm",
+    "lyricsWithChords": "[Intro]\n|D  G|   A|   Bm|    |\n|   G|   A|   Bm|    |\n\n[Verse 1]\n[G]Anuragika [A]nethu maane piya [Bm]nagala\n[G]Mandakini [A]tharu yaaye [Bm]sarisaralaa\n[G]Sihina mavanaa [A]denetha soyalaa\n[Bm]Pawana kalathaa haguma gavasaa\n[G]Ahasa kalambaa [A]obama soyanaa\n[Bm]Diviya nothakaa obama pathanaa\n[B]Shrungaariya [A]soyaa [Bm]mandaakini gevaa\n[B]Mahaamera [A]davaa [B]obavetha [G]lan [A]vemi [B]sadaa\n\n[Chorus]\nMaa obe [D]daathama [A]daraa [Bm]gena yami [D]lookaya [Bm]pura\nAadara [D]heesara yava [A]obavetha lan vemi [B]sadaa\nRaa mavu [D]heenaya [B]pura obe ruwa [D]maa dutu [B]nisaa\nLookaya [D]paa mula [Bm]thiyaa oba vetha [D]lan [A]vemi [Bm]sadaa\n\n[G]Aa[D]sha...[Bm]\nLan [G]lan veedo [Bm]samadaa\n\n[Verse 2]\n[G]Mage hadawathe [A]ruwa mavee [Bm]nil nethu age mata danee\n[G]Hanguman mavee [A]raa thunyamee [Bm]oba gana nitharama sithee\n[G]Sithuvili mage [A]sasala ve [Bm]mal pini vage suwa danee\n[G]Riduman nodee [A]mathu kisi dinee [Bm]obe nethu nitharama mavee\n\n[Ending]\n[G]Aa[D]sha...[Bm]\nLan [G]lan [Bm]veedo\nYantham [G]paavee [Bm]yan yan [G]nee...[D]doo... [Bm]Samadaa..."
+  },
+  {
+    "id": 17,
+    "title": "නෙත් මානේම",
+    "artist": "Dilu Beats",
+    "category": "Love Songs",
+    "originalKey": "Em",
+    "lyricsWithChords": "Capo: 1st Fret\n\n[Em]කතරක තනි [D]දැවෙන වලාවේ\n[C]එක දවසක [D]සෙවනෙහි ආවේ\n[Em]හිරි පොද නැති [D]කඳුලු අවාරේ [C]මා\n[Em]තනි තරුවක් [D]මියෙන වෙලාවේ\n[C]ඔබෙ දසුනක් [D]මැවෙන නියාවේ\n[Em]අද තවමත් [D]සඳලු තලාවේ [C]මා\n\n[Em]ඒ රිදුම් නිවී [D]මා හදේ\n[C]ඈ ළඟින් [D]රැඳිලා වගේ\n[Em]සීරුවෙන් ළයේ [D]පෙම් මල් [C]පීදුනා\n[Em]මං නුඹෙ [D]නෙත්මානෙම [C]ඉන්නම්\nමුව [Em]සරසන් [D]සුසුමක් ගානෙ [C]හිඳී නම්\nමේ [Em]හිත සනසන් [D]හැඟුමන් මාගෙ [C]විඳී නම්\nඔබ [Em]එනකල් [D]මොහොතක් මා මේ [C]හිඳින්නම්\n\n[Em]මැවුනාවේ [D]ගිම්හානේ දැන් [C]ආලේ කතා\n[Em]ඇහුනාවේ [D]ගුම්නාදේ තුන් [C]යාමේ පුරා\nරෑ [Em]හීන ගානෙ [D]ආයෙ ආයෙ\n[Em]ඔය රූපෙ [D]පේන වාරේ\nනුඹෙ [Em]දෑස මානේ [D]නැවතු[C]නා\nමට [Em]හීන ගේන [D]අංගනාවේ\nපෙර[Em]දාක ඇයිද [D]නාවේ\n[Em]නොකියා කියූ [D]දේ තේරු[C]නා\n[Em]ඒ රිදුම් නිවී [D]මා හදේ..."
+  }
 ]
